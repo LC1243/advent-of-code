@@ -1,0 +1,7 @@
+# Puzzle inputs/examples (not to be shared)
+*.txt
+
+# Python
+.venv/
+__pycache__/
+*.pyc
